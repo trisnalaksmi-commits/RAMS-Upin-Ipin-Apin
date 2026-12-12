@@ -1,0 +1,11 @@
+        </main>
+
+    </div>
+
+</div>
+
+<!-- JavaScript Global -->
+<script src="<?php echo RAMS_BASE_URL; ?>/aset/js/skrip.js"></script>
+
+</body>
+</html>
